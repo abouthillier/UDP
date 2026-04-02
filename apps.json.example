@@ -1,0 +1,12 @@
+{
+  "nameOfKioskApp": {
+    "endpoints": [
+      "ipAddressOfKioskApp:portNumber"
+    ],
+    "messages": [
+      "message1",
+      "message2",
+      "message3"
+    ]
+  }
+}
